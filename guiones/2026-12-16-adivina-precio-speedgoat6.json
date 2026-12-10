@@ -1,0 +1,16 @@
+{
+  "salida": "videos/2026-12-16-tiktok-adivina-precio-speedgoat6.mp4",
+  "chip": "ADIVINÁ EL PRECIO",
+  "gancho": ["¿CUÁNTO SALE", "LA DEL CERRO?"],
+  "corte": 1.1,
+  "segmentos": [
+    {"texto": "¿Cuánto creés que sale la *Hoka Speedgoat 6*? Dejalo en los comentarios antes de que lo diga.", "clips": ["speedgoat-azul.mov@0.3", "speedgoat-naranja.mov@1.0"]},
+    {"texto": "Es la Hoka para el *cerro*: suela con mucho *agarre* en tierra y piedra. *Original* y nueva, en su caja.", "clips": ["speedgoat-gris.mov@2.0", "speedgoat-azul.mov@4.0", "speedgoat-naranja.mov@5.0"]},
+    {"texto": "Tres.", "grande": "3", "clips": ["speedgoat-azul.mov@7.0"]},
+    {"texto": "Dos.", "grande": "2", "clips": ["speedgoat-naranja.mov@7.5"]},
+    {"texto": "Uno.", "grande": "1", "clips": ["speedgoat-gris.mov@7.5"]},
+    {"texto": "Sale doscientos cincuenta mil pesos de contado.", "grande": "$250.000", "chip": "PRECIO", "clips": ["speedgoat-azul.mov@5.5"]},
+    {"texto": "¿Le pegaste? Comentá cuánto dijiste y seguinos para el próximo.", "clips": ["speedgoat-naranja.mov@3.0", "speedgoat-gris.mov@5.0"]}
+  ],
+  "cierre": {"titulo": "¿LE PEGASTE?", "sub": "comentá y seguinos", "pastilla": "se viene otro", "dur": 2.0}
+}

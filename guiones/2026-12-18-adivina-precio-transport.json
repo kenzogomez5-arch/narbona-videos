@@ -1,0 +1,16 @@
+{
+  "salida": "videos/2026-12-18-tiktok-adivina-precio-transport.mp4",
+  "chip": "ADIVINÁ EL PRECIO",
+  "gancho": ["¿CUÁNTO SALE", "ESTA HOKA?"],
+  "corte": 1.1,
+  "segmentos": [
+    {"texto": "¿Cuánto creés que sale la *Hoka Transport*? Dejalo en los comentarios antes de que lo diga.", "clips": ["transport-negras.mov@0.3", "transport-verdes.mov@1.0"]},
+    {"texto": "Es para el *día a día*: la ciudad, caminar mucho y algún sendero. *Original* y nueva, en su caja.", "clips": ["transport-negras.mov@3.0", "transport-verdes.mov@4.5", "transport-negras.mov@6.0"]},
+    {"texto": "Tres.", "grande": "3", "clips": ["transport-negras.mov@8.0"]},
+    {"texto": "Dos.", "grande": "2", "clips": ["transport-verdes.mov@8.5"]},
+    {"texto": "Uno.", "grande": "1", "clips": ["transport-negras.mov@9.0"]},
+    {"texto": "Sale doscientos diez mil pesos de contado.", "grande": "$210.000", "chip": "PRECIO", "clips": ["transport-negras.mov@5.0"]},
+    {"texto": "¿Le pegaste? Comentá cuánto dijiste y seguinos para el próximo.", "clips": ["transport-verdes.mov@2.5", "transport-negras.mov@1.5"]}
+  ],
+  "cierre": {"titulo": "¿LE PEGASTE?", "sub": "comentá y seguinos", "pastilla": "se viene otro", "dur": 2.0}
+}
