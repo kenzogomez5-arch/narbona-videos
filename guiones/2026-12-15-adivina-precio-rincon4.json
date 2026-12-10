@@ -1,0 +1,16 @@
+{
+  "salida": "videos/2026-12-15-tiktok-adivina-precio-rincon4.mp4",
+  "chip": "ADIVINÁ EL PRECIO",
+  "gancho": ["¿CUÁNTO SALE", "ESTA HOKA?"],
+  "corte": 1.1,
+  "segmentos": [
+    {"texto": "¿Cuánto creés que sale esta *Hoka Rincon 4*? Dejalo en los comentarios antes de que lo diga.", "clips": ["rincon4.mov@0.3", "rincon4.mov@3.5"]},
+    {"texto": "Es *muy liviana*, para entrenar rápido y para el día a día. *Original* y nueva, en su caja.", "clips": ["rincon4.mov@5.5", "rincon4.mov@2.0"]},
+    {"texto": "Tres.", "grande": "3", "clips": ["rincon4.mov@7.0"]},
+    {"texto": "Dos.", "grande": "2", "clips": ["rincon4.mov@8.0"]},
+    {"texto": "Uno.", "grande": "1", "clips": ["rincon4.mov@9.0"]},
+    {"texto": "Sale ciento ochenta y cinco mil pesos de contado.", "grande": "$185.000", "chip": "PRECIO", "clips": ["rincon4.mov@4.5"]},
+    {"texto": "¿Le pegaste? Comentá cuánto dijiste y seguinos para el próximo.", "clips": ["rincon4.mov@1.0", "rincon4.mov@6.5"]}
+  ],
+  "cierre": {"titulo": "¿LE PEGASTE?", "sub": "comentá y seguinos", "pastilla": "se viene otro", "dur": 2.0}
+}

@@ -1,0 +1,14 @@
+{
+  "salida": "videos/2026-12-14-tiktok-asfalto-o-cerro.mp4",
+  "chip": "CUÁL TE SIRVE",
+  "gancho": ["¿CORRÉS EN ASFALTO", "O EN EL CERRO?"],
+  "corte": 1.1,
+  "segmentos": [
+    {"texto": "¿Corrés en asfalto o en el cerro? Mirá esto antes de comprar.", "clips": ["clifton10.mov@0.3", "challenger8azul.mov@0.5"]},
+    {"texto": "Si corrés en *asfalto*, la *Clifton 10*: liviana y amortiguada para sumar kilómetros.", "chip": "ASFALTO", "clips": ["clifton10.mov@3.0"]},
+    {"texto": "Si vas al *cerro*, la *Challenger 8*: tiene más agarre en tierra y piedra.", "chip": "CERRO", "clips": ["challenger8azul.mov@3.0", "challenger8amarillas.mov@2.0"]},
+    {"texto": "Y si hacés las dos cosas, también es la *Challenger*, porque anda bien en los dos.", "chip": "LAS DOS", "clips": ["challenger8amarillas.mov@5.0", "challenger8azul.mov@6.0"]},
+    {"texto": "Comentá dónde corrés y te decimos cuál. Guardalo y seguinos.", "clips": ["clifton10.mov@6.0", "challenger8azul.mov@1.5"]}
+  ],
+  "cierre": {"titulo": "GUARDALO", "sub": "y seguinos", "pastilla": "para no perderte la próxima", "dur": 2.0}
+}
