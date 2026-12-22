@@ -1,0 +1,8 @@
+<!DOCTYPE html><meta charset="utf-8"><title>relay</title>
+<script>
+// Pasa una imagen de este repo a la página que la embebe (Meta Business Suite), sin datos privados.
+const p = new URLSearchParams(location.search).getAll('f');
+Promise.all(p.map(f => fetch(f).then(r => r.arrayBuffer()).then(b => ({name: f.split('/').pop(), buf: b}))))
+  .then(files => parent.postMessage({narbona: true, files}, '*', files.map(x => x.buf)))
+  .catch(e => parent.postMessage({narbona: true, error: String(e)}, '*'));
+</script>
