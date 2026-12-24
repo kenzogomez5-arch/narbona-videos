@@ -1,0 +1,16 @@
+{
+  "salida": "videos/2026-12-26-tiktok-adivina-precio-challenger8.mp4",
+  "chip": "ADIVINÁ EL PRECIO",
+  "gancho": ["¿CUÁNTO SALE", "ESTA HOKA?"],
+  "corte": 1.1,
+  "segmentos": [
+    {"texto": "¿Cuánto creés que sale la *Hoka Challenger 8*? Dejalo en los comentarios antes de que lo diga.", "clips": ["challenger8azul.mov@0.3", "challenger8amarillas.mov@1.0"]},
+    {"texto": "Es la Hoka que anda en *asfalto* y en *cerro*. *Original* y nueva, en su caja.", "clips": ["challenger8azul.mov@3.0", "challenger8amarillas.mov@4.0", "challenger8azul.mov@5.5"]},
+    {"texto": "Tres.", "grande": "3", "clips": ["challenger8amarillas.mov@6.0"]},
+    {"texto": "Dos.", "grande": "2", "clips": ["challenger8azul.mov@7.0"]},
+    {"texto": "Uno.", "grande": "1", "clips": ["challenger8amarillas.mov@7.5"]},
+    {"texto": "Sale doscientos cuarenta y cinco mil pesos de contado.", "grande": "$245.000", "chip": "PRECIO", "clips": ["challenger8azul.mov@2.0"]},
+    {"texto": "¿Le pegaste? Comentá cuánto dijiste y seguinos para el próximo.", "clips": ["challenger8amarillas.mov@3.0", "challenger8azul.mov@1.5"]}
+  ],
+  "cierre": {"titulo": "¿LE PEGASTE?", "sub": "comentá y seguinos", "pastilla": "se viene otro", "dur": 2.0}
+}

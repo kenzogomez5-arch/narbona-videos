@@ -1,0 +1,16 @@
+{
+  "salida": "videos/2026-12-27-tiktok-adivina-precio-clifton10.mp4",
+  "chip": "ADIVINÁ EL PRECIO",
+  "gancho": ["¿CUÁNTO SALE", "LA CLIFTON 10?"],
+  "corte": 1.1,
+  "segmentos": [
+    {"texto": "¿Cuánto creés que sale la *Hoka Clifton 10*? Dejalo en los comentarios antes de que lo diga.", "clips": ["clifton10.mov@0.3", "clifton10.mov@2.0"]},
+    {"texto": "Es la Hoka más *liviana* para sumar kilómetros en *asfalto*. *Original* y nueva, en su caja.", "clips": ["clifton10.mov@3.5", "clifton10.mov@5.0", "clifton10.mov@6.5"]},
+    {"texto": "Tres.", "grande": "3", "clips": ["clifton10.mov@1.2"]},
+    {"texto": "Dos.", "grande": "2", "clips": ["clifton10.mov@4.2"]},
+    {"texto": "Uno.", "grande": "1", "clips": ["clifton10.mov@7.0"]},
+    {"texto": "Sale doscientos treinta mil pesos de contado.", "grande": "$230.000", "chip": "PRECIO", "clips": ["clifton10.mov@2.8"]},
+    {"texto": "¿Le pegaste? Comentá cuánto dijiste y seguinos para el próximo.", "clips": ["clifton10.mov@5.8", "clifton10.mov@0.8"]}
+  ],
+  "cierre": {"titulo": "¿LE PEGASTE?", "sub": "comentá y seguinos", "pastilla": "se viene otro", "dur": 2.0}
+}

@@ -1,0 +1,14 @@
+{
+  "salida": "videos/2026-12-28-tiktok-talle-en-centimetros.mp4",
+  "chip": "TALLE CORRECTO",
+  "gancho": ["NO PIDAS TU TALLE", "DE SIEMPRE"],
+  "corte": 1.1,
+  "segmentos": [
+    {"texto": "¿Pedís tu *talle de siempre* y después te queda chica? Pasa un montón.", "clips": ["speedgoat-azul.mov@0.3", "challenger8azul.mov@0.8"]},
+    {"texto": "Cada marca *calza distinto*. Un cuarenta y uno en una puede ser un cuarenta y dos en otra.", "chip": "CALZA DISTINTO", "clips": ["transport-negras.mov@1.0", "rincon4.mov@1.5", "clifton10.mov@2.0"]},
+    {"texto": "Lo seguro es medir tu pie en *centímetros*: apoyalo en una hoja, marcá el talón y la punta, y medí.", "chip": "MEDÍ EN CM", "clips": ["speedgoat-naranja.mov@3.0", "challenger8amarillas.mov@3.5", "speedgoat-gris.mov@4.0"]},
+    {"texto": "Pasanos los *centímetros* por mensaje y te decimos qué talle te va en cada modelo.", "clips": ["transport-verdes.mov@2.0", "rincon4.mov@4.0"]},
+    {"texto": "Guardalo para tu próxima compra y seguinos.", "clips": ["challenger8azul.mov@5.0", "speedgoat-azul.mov@6.0"]}
+  ],
+  "cierre": {"titulo": "GUARDALO", "sub": "y seguinos", "pastilla": "pasanos tus cm por mensaje", "dur": 2.0}
+}
