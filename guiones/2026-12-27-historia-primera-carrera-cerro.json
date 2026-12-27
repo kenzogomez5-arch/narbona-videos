@@ -1,0 +1,16 @@
+{
+  "salida": "videos/2026-12-27-tiktok-historia-primera-carrera-cerro.mp4",
+  "chip": "¿TE PASÓ?",
+  "gancho": ["TU PRIMERA CARRERA", "EN EL CERRO"],
+  "corte": 2.0,
+  "segmentos": [
+    {"texto": "Te anotaste en tu primera carrera de *trail* en el cerro.", "clips": ["cer-largada.mp4@0"]},
+    {"texto": "Y fuiste con las zapatillas más *lindas* que tenías: las del gimnasio.", "clips": ["cer-lindas.mp4@0"]},
+    {"texto": "Kilómetro dos: tierra suelta, piedras, y vos *patinando* en cada bajada.", "clips": ["cer-patina.mp4@0"]},
+    {"texto": "Llegaste último, con las zapatillas *destruidas*.", "clips": ["cer-llegada.mp4@0"]},
+    {"texto": "No eran malas. Eran para *asfalto*. En el cerro necesitás suela con *tacos*.", "chip": "ASFALTO VS CERRO", "clips": ["cer-suelas.mp4@0"]},
+    {"texto": "Por eso en *Narbona*, antes de venderte, te preguntamos *dónde corrés*. Para el cerro, *Speedgoat* o *Challenger*.", "chip": "NARBONA", "clips": ["speedgoat-azul.mov@1.0", "challenger8azul.mov@2.0", "speedgoat-naranja.mov@3.0", "challenger8amarillas.mov@2.5"]},
+    {"texto": "Comentá dónde corrés y te decimos cuál. Seguinos.", "clips": ["speedgoat-gris.mov@3.0", "challenger8azul.mov@5.0"]}
+  ],
+  "cierre": {"titulo": "¿DÓNDE CORRÉS?", "sub": "comentá y seguinos", "pastilla": "te decimos cuál te sirve", "dur": 2.0}
+}

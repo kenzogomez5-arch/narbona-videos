@@ -1,6 +1,7 @@
 """Escenas en dibujo plano (estilo historieta) para los TikTok de "historia".
 
-Uso:  python scripts/escenas_dibujo.py CARPETA_SALIDA
+Uso:  python scripts/escenas_dibujo.py CARPETA_SALIDA          (historia Hoka trucha)
+      python scripts/escenas_dibujo.py cerro CARPETA_SALIDA    (historia primera carrera en el cerro)
 Genera PNG 1080x1920 y los pasa a clips .mp4 de 8 s con un zoom lento,
 para usarlos como "clips" en tiktok_render.py (ver guiones/*-historia-*.json).
 """
@@ -108,7 +109,7 @@ def billetes(d, x, y, n=7):
         d.ellipse([x + dx + 65, y + dy + 18, x + dx + 105, y + dy + 58], outline=(40, 120, 50), width=5)
 
 
-def zapatilla(d, x, y, s=1.0, trucha=False):
+def zapatilla(d, x, y, s=1.0, trucha=False, marca=None):
     def S(v):
         return v * s
     capellada = (235, 235, 240) if not trucha else (225, 220, 200)
@@ -121,7 +122,7 @@ def zapatilla(d, x, y, s=1.0, trucha=False):
         d.polygon([(x + S(430), y + S(120)), (x + S(610), y + S(110)), (x + S(640), y + S(150)), (x + S(430), y + S(165))], fill=(60, 40, 30))
         d.text((x + S(300), y + S(10)), "HOKKA", font=fuente(F_ANTON, int(S(95))), fill=(70, 90, 200), anchor="mm")
     else:
-        d.text((x + S(300), y + S(10)), "HOKA", font=fuente(F_ANTON, int(S(95))), fill=(30, 70, 160), anchor="mm")
+        d.text((x + S(300), y + S(10)), marca or "HOKA", font=fuente(F_ANTON, int(S(95))), fill=(30, 70, 160), anchor="mm")
 
 
 def celular_grande(img, lineas):
@@ -230,5 +231,109 @@ def main():
         print("ok", nombre)
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and (len(sys.argv) < 2 or sys.argv[1] != "cerro"):
     main()
+
+
+# --- Historia "primera carrera en el cerro" ---
+
+def cerro_fondo(d, arriba=(120, 190, 245)):
+    cielo(d, arriba, (220, 238, 255))
+    nube(d, 120, 260, 0.7); nube(d, 700, 380, 0.5)
+    d.polygon([(-100, 1300), (300, 600), (700, 1300)], fill=(110, 140, 90))
+    d.polygon([(300, 1300), (760, 480), (1250, 1300)], fill=(90, 120, 75))
+    d.polygon([(690, 600), (760, 480), (830, 600)], fill=BLANCO)
+    d.rectangle([0, 1280, W, H], fill=(170, 125, 80))
+
+
+def piedras(d, n=9, y0=1350):
+    import random
+    r = random.Random(4)
+    for _ in range(n):
+        x, y, s = r.randint(0, W), r.randint(y0, H - 100), r.randint(40, 110)
+        d.ellipse([x, y, x + s * 1.5, y + s], fill=(120, 110, 100), outline=(80, 70, 65), width=6)
+
+
+def esc_largada(path):
+    img = Image.new("RGB", (W, H)); d = ImageDraw.Draw(img)
+    cerro_fondo(d)
+    d.rectangle([60, 560, 90, 1400], fill=(60, 60, 60)); d.rectangle([990, 560, 1020, 1400], fill=(60, 60, 60))
+    d.rectangle([60, 540, 1020, 670], fill=(230, 60, 50))
+    d.text((540, 605), "LARGADA 10K TRAIL", font=fuente(F_ANTON, 90), fill=BLANCO, anchor="mm")
+    persona(d, 540, 1780, cara="feliz", brazo_arriba=True, escala=0.85)
+    d.rectangle([450, 1150, 630, 1270], fill=BLANCO, outline=NEGRO, width=5)
+    d.text((540, 1210), "127", font=fuente(F_ANTON, 80), fill=NEGRO, anchor="mm")
+    img.save(path)
+
+
+def esc_lindas(path):
+    img = Image.new("RGB", (W, H)); d = ImageDraw.Draw(img)
+    for y in range(H):
+        d.line([(0, y), (W, y)], fill=(255, 235 - y // 25, 200))
+    zapatilla(d, 230, 1050, 1.0, marca="GYM")
+    for x, y in ((200, 820), (880, 900), (520, 700), (900, 1300)):
+        d.polygon([(x, y - 50), (x + 14, y - 14), (x + 50, y), (x + 14, y + 14), (x, y + 50), (x - 14, y + 14), (x - 50, y), (x - 14, y - 14)], fill=(255, 210, 0))
+    d.text((540, 1500), "las del gym", font=fuente(F_POP, 70), fill=(90, 60, 40), anchor="mm")
+    img.save(path)
+
+
+def esc_patina(path):
+    img = Image.new("RGB", (W, H)); d = ImageDraw.Draw(img)
+    cielo(d)
+    d.polygon([(0, 700), (W, 1350), (W, H), (0, H)], fill=(170, 125, 80))  # bajada
+    piedras(d, 12, 1250)
+    # persona inclinada: dibujar en otra imagen y rotar
+    p = Image.new("RGBA", (W, H), (0, 0, 0, 0)); pd = ImageDraw.Draw(p)
+    persona(pd, 540, 1750, cara="sorpresa", brazo_arriba=True, escala=0.8)
+    p = p.rotate(28, center=(540, 1300))
+    img.paste(p, (0, -120), p)
+    for i in range(4):
+        d.line([(160 + i * 50, 1380 + i * 30), (60 + i * 50, 1420 + i * 30)], fill=(120, 90, 60), width=12)
+    d.text((540, 450), "¡¡AAAH!!", font=fuente(F_ANTON, 150), fill=BLANCO, anchor="mm", stroke_width=10, stroke_fill=(200, 60, 40))
+    img.save(path)
+
+
+def esc_llegada(path):
+    img = Image.new("RGB", (W, H)); d = ImageDraw.Draw(img)
+    cerro_fondo(d, (200, 150, 160))
+    d.rectangle([60, 560, 90, 1400], fill=(60, 60, 60)); d.rectangle([990, 560, 1020, 1400], fill=(60, 60, 60))
+    d.rectangle([60, 540, 1020, 670], fill=(70, 70, 80))
+    d.text((540, 605), "LLEGADA", font=fuente(F_ANTON, 100), fill=BLANCO, anchor="mm")
+    persona(d, 540, 1780, cara="triste", escala=0.85)
+    for x, y in ((380, 1650), (620, 1700), (700, 1600)):
+        d.ellipse([x, y, x + 90, y + 50], fill=(110, 80, 50))
+    d.text((540, 420), "puesto 98 de 98", font=fuente(F_POP, 70), fill=BLANCO, anchor="mm")
+    img.save(path)
+
+
+def esc_suelas(path):
+    img = Image.new("RGB", (W, H)); d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, W, H], fill=(245, 240, 230))
+    d.line([(540, 300), (540, 1650)], fill=(200, 200, 200), width=8)
+    d.text((280, 420), "ASFALTO", font=fuente(F_ANTON, 100), fill=(60, 60, 70), anchor="mm")
+    d.text((800, 420), "CERRO", font=fuente(F_ANTON, 100), fill=(70, 110, 60), anchor="mm")
+    # suela lisa
+    d.rounded_rectangle([150, 1150, 410, 1650], 120, fill=(70, 70, 75))
+    for y in range(1200, 1620, 70):
+        d.line([(190, y), (370, y)], fill=(95, 95, 100), width=10)
+    # suela con tacos
+    d.rounded_rectangle([670, 1150, 930, 1650], 120, fill=(60, 60, 60))
+    for y in range(1190, 1620, 75):
+        for x in (700, 770, 840):
+            d.polygon([(x, y), (x + 50, y + 15), (x + 40, y + 55), (x - 5, y + 45)], fill=(240, 120, 40))
+    img.save(path)
+
+
+def main_cerro():
+    out = sys.argv[2] if len(sys.argv) > 2 else "clips"
+    os.makedirs(out, exist_ok=True)
+    for nombre, fn in (("cer-largada", esc_largada), ("cer-lindas", esc_lindas), ("cer-patina", esc_patina),
+                       ("cer-llegada", esc_llegada), ("cer-suelas", esc_suelas)):
+        png = os.path.join(out, nombre + ".png")
+        fn(png)
+        a_clip(png, os.path.join(out, nombre + ".mp4"))
+        print("ok", nombre)
+
+
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "cerro":
+    main_cerro()
