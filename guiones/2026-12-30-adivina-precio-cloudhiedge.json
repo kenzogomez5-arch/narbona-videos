@@ -1,0 +1,68 @@
+{
+ "salida": "videos/2026-12-30-tiktok-adivina-precio-cloudhiedge.mp4",
+ "chip": "ADIVINÁ EL PRECIO",
+ "gancho": [
+  "¿CUÁNTO SALE",
+  "ESTA ON?"
+ ],
+ "corte": 1.1,
+ "segmentos": [
+  {
+   "texto": "¿Cuánto creés que sale la *On Cloud Hi Edge*? Dejalo en los comentarios antes de que lo diga.",
+   "clips": [
+    "cloudhiedge.mov@0.3",
+    "cloudhiedge.mov@1.0"
+   ]
+  },
+  {
+   "texto": "Es la *On* de caña alta, para el día a día con mucha onda. *Original* y nueva, en su caja.",
+   "clips": [
+    "cloudhiedge.mov@3.0",
+    "cloudhiedge.mov@4.0",
+    "cloudhiedge.mov@5.5"
+   ]
+  },
+  {
+   "texto": "Tres.",
+   "grande": "3",
+   "clips": [
+    "cloudhiedge.mov@6.0"
+   ]
+  },
+  {
+   "texto": "Dos.",
+   "grande": "2",
+   "clips": [
+    "cloudhiedge.mov@7.0"
+   ]
+  },
+  {
+   "texto": "Uno.",
+   "grande": "1",
+   "clips": [
+    "cloudhiedge.mov@7.5"
+   ]
+  },
+  {
+   "texto": "Sale ciento sesenta y cinco mil pesos de contado.",
+   "grande": "$165.000",
+   "chip": "PRECIO",
+   "clips": [
+    "cloudhiedge.mov@2.0"
+   ]
+  },
+  {
+   "texto": "¿Le pegaste? Comentá cuánto dijiste y seguinos para el próximo.",
+   "clips": [
+    "cloudhiedge.mov@3.0",
+    "cloudhiedge.mov@1.5"
+   ]
+  }
+ ],
+ "cierre": {
+  "titulo": "¿LE PEGASTE?",
+  "sub": "comentá y seguinos",
+  "pastilla": "se viene otro",
+  "dur": 2.0
+ }
+}

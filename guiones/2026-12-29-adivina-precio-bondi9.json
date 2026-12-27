@@ -1,0 +1,68 @@
+{
+ "salida": "videos/2026-12-29-tiktok-adivina-precio-bondi9.mp4",
+ "chip": "ADIVINÁ EL PRECIO",
+ "gancho": [
+  "¿CUÁNTO SALE",
+  "LA BONDI 9?"
+ ],
+ "corte": 1.1,
+ "segmentos": [
+  {
+   "texto": "¿Cuánto creés que sale la *Hoka Bondi 9*? Dejalo en los comentarios antes de que lo diga.",
+   "clips": [
+    "bondi9-blancas.mov@0.3",
+    "bondi9-celeste.mov@1.0"
+   ]
+  },
+  {
+   "texto": "Es la Hoka con *más amortiguación*, para caminar o correr muchas horas. *Original* y nueva, en su caja.",
+   "clips": [
+    "bondi9-blancas.mov@3.0",
+    "bondi9-celeste.mov@4.0",
+    "bondi9-blancas.mov@5.5"
+   ]
+  },
+  {
+   "texto": "Tres.",
+   "grande": "3",
+   "clips": [
+    "bondi9-celeste.mov@6.0"
+   ]
+  },
+  {
+   "texto": "Dos.",
+   "grande": "2",
+   "clips": [
+    "bondi9-blancas.mov@7.0"
+   ]
+  },
+  {
+   "texto": "Uno.",
+   "grande": "1",
+   "clips": [
+    "bondi9-blancas.mov@7.5"
+   ]
+  },
+  {
+   "texto": "Sale doscientos veintinueve mil pesos de contado.",
+   "grande": "$229.000",
+   "chip": "PRECIO",
+   "clips": [
+    "bondi9-blancas.mov@2.0"
+   ]
+  },
+  {
+   "texto": "¿Le pegaste? Comentá cuánto dijiste y seguinos para el próximo.",
+   "clips": [
+    "bondi9-celeste.mov@3.0",
+    "bondi9-blancas.mov@1.5"
+   ]
+  }
+ ],
+ "cierre": {
+  "titulo": "¿LE PEGASTE?",
+  "sub": "comentá y seguinos",
+  "pastilla": "se viene otro",
+  "dur": 2.0
+ }
+}

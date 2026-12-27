@@ -1,0 +1,68 @@
+{
+ "salida": "videos/2026-12-31-tiktok-adivina-precio-arahi7.mp4",
+ "chip": "ADIVINÁ EL PRECIO",
+ "gancho": [
+  "¿CUÁNTO SALE",
+  "LA ARAHI 7?"
+ ],
+ "corte": 1.1,
+ "segmentos": [
+  {
+   "texto": "¿Cuánto creés que sale la *Hoka Arahi 7*? Dejalo en los comentarios antes de que lo diga.",
+   "clips": [
+    "arahi7-azules.mov@0.3",
+    "arahi7-azules.mov@1.0"
+   ]
+  },
+  {
+   "texto": "Es la Hoka *estable*, cómoda para sumar kilómetros todos los días. *Original* y nueva, en su caja.",
+   "clips": [
+    "arahi7-azules.mov@3.0",
+    "arahi7-azules.mov@4.0",
+    "arahi7-azules.mov@5.5"
+   ]
+  },
+  {
+   "texto": "Tres.",
+   "grande": "3",
+   "clips": [
+    "arahi7-azules.mov@6.0"
+   ]
+  },
+  {
+   "texto": "Dos.",
+   "grande": "2",
+   "clips": [
+    "arahi7-azules.mov@7.0"
+   ]
+  },
+  {
+   "texto": "Uno.",
+   "grande": "1",
+   "clips": [
+    "arahi7-azules.mov@7.5"
+   ]
+  },
+  {
+   "texto": "Sale ciento setenta mil pesos de contado.",
+   "grande": "$170.000",
+   "chip": "PRECIO",
+   "clips": [
+    "arahi7-azules.mov@2.0"
+   ]
+  },
+  {
+   "texto": "¿Le pegaste? Comentá cuánto dijiste y seguinos para el próximo.",
+   "clips": [
+    "arahi7-azules.mov@3.0",
+    "arahi7-azules.mov@1.5"
+   ]
+  }
+ ],
+ "cierre": {
+  "titulo": "¿LE PEGASTE?",
+  "sub": "comentá y seguinos",
+  "pastilla": "se viene otro",
+  "dur": 2.0
+ }
+}
