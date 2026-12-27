@@ -1,0 +1,17 @@
+{
+  "salida": "videos/2026-12-27-tiktok-historia-hoka-trucha.mp4",
+  "chip": "¿TE PASÓ?",
+  "gancho": ["¿UNAS HOKA", "A $90.000?"],
+  "corte": 2.0,
+  "segmentos": [
+    {"texto": "Juntaste doscientos mil pesos para tus primeras *Hoka*.", "clips": ["dib-plata.mp4@0"]},
+    {"texto": "Y en Marketplace aparecen unas *originales* a noventa mil.", "clips": ["dib-publicacion.mp4@0"]},
+    {"texto": "Le escribís si siguen disponibles, y te dice: sí amigo, pasame el *anticipo*.", "clips": ["dib-chat.mp4@0"]},
+    {"texto": "Llegan a la semana. La caja *trucha*, el logo *torcido*.", "clips": ["dib-caja.mp4@0"]},
+    {"texto": "Y a los tres días, la suela *despegada*.", "clips": ["dib-suela.mp4@0"]},
+    {"texto": "Noventa mil pesos *tirados*.", "chip": "-$90.000", "clips": ["dib-enojado.mp4@0"]},
+    {"texto": "Por eso en *Narbona* son *originales*, nuevas y en su caja. Escribinos y te mostramos el par antes de pagar.", "chip": "ORIGINALES", "clips": ["bondi9-blancas.mov@0.5", "clifton10.mov@2.0", "speedgoat-azul.mov@3.0", "challenger8azul.mov@2.0"]},
+    {"texto": "Comentá si te pasó y seguinos.", "clips": ["rincon4.mov@3.0", "transport-negras.mov@2.0"]}
+  ],
+  "cierre": {"titulo": "¿TE PASÓ?", "sub": "comentá y seguinos", "pastilla": "originales, en su caja", "dur": 2.0}
+}
