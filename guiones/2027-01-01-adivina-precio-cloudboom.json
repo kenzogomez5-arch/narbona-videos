@@ -1,0 +1,68 @@
+{
+ "salida": "videos/2027-01-01-tiktok-adivina-precio-cloudboom.mp4",
+ "chip": "ADIVINÁ EL PRECIO",
+ "gancho": [
+  "¿CUÁNTO SALE",
+  "ESTA ON CLOUDBOOM?"
+ ],
+ "corte": 1.1,
+ "segmentos": [
+  {
+   "texto": "¿Cuánto creés que sale esta *On Cloudboom* de mujer? Dejalo en los comentarios antes de que lo diga.",
+   "clips": [
+    "cloudboom-m.mov@0.3",
+    "cloudboom-m.mov@2.0"
+   ]
+  },
+  {
+   "texto": "Liviana y *rápida*, hecha para correr. *Original* y nueva, en su caja. Hay un solo par.",
+   "clips": [
+    "cloudboom-m.mov@3.5",
+    "cloudboom-m.mov@5.0",
+    "cloudboom-m.mov@6.5"
+   ]
+  },
+  {
+   "texto": "Tres.",
+   "grande": "3",
+   "clips": [
+    "cloudboom-m.mov@7.5"
+   ]
+  },
+  {
+   "texto": "Dos.",
+   "grande": "2",
+   "clips": [
+    "cloudboom-m.mov@8.3"
+   ]
+  },
+  {
+   "texto": "Uno.",
+   "grande": "1",
+   "clips": [
+    "cloudboom-m.mov@9.0"
+   ]
+  },
+  {
+   "texto": "Sale ciento cincuenta mil pesos de contado.",
+   "grande": "$150.000",
+   "chip": "PRECIO",
+   "clips": [
+    "cloudboom-m.mov@4.5"
+   ]
+  },
+  {
+   "texto": "¿Le pegaste? Comentá cuánto dijiste y seguinos para el próximo.",
+   "clips": [
+    "cloudboom-m.mov@6.0",
+    "cloudboom-m.mov@3.0"
+   ]
+  }
+ ],
+ "cierre": {
+  "titulo": "¿LE PEGASTE?",
+  "sub": "comentá y seguinos",
+  "pastilla": "se viene otro",
+  "dur": 2.0
+ }
+}
