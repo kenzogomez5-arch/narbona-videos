@@ -1,0 +1,68 @@
+{
+ "salida": "videos/2027-01-02-tiktok-adivina-precio-total90.mp4",
+ "chip": "ADIVINÁ EL PRECIO",
+ "gancho": [
+  "¿CUÁNTO SALEN",
+  "LAS NIKE TOTAL 90?"
+ ],
+ "corte": 1.1,
+ "segmentos": [
+  {
+   "texto": "¿Cuánto creés que salen estas *Nike Total 90* doradas? Dejalo en los comentarios antes de que lo diga.",
+   "clips": [
+    "total90.mov@0.3",
+    "total90.mov@1.5"
+   ]
+  },
+  {
+   "texto": "Las clásicas para jugar al *fútbol 5*. *Originales* y nuevas, en su caja. Del 40 y medio al 43.",
+   "clips": [
+    "total90.mov@2.5",
+    "total90.mov@3.5",
+    "total90.mov@4.5"
+   ]
+  },
+  {
+   "texto": "Tres.",
+   "grande": "3",
+   "clips": [
+    "total90.mov@5.0"
+   ]
+  },
+  {
+   "texto": "Dos.",
+   "grande": "2",
+   "clips": [
+    "total90.mov@5.8"
+   ]
+  },
+  {
+   "texto": "Uno.",
+   "grande": "1",
+   "clips": [
+    "total90.mov@6.5"
+   ]
+  },
+  {
+   "texto": "Salen cien mil pesos de contado.",
+   "grande": "$100.000",
+   "chip": "PRECIO",
+   "clips": [
+    "total90.mov@3.0"
+   ]
+  },
+  {
+   "texto": "¿Le pegaste? Comentá cuánto dijiste y seguinos para el próximo.",
+   "clips": [
+    "total90.mov@6.0",
+    "total90.mov@1.0"
+   ]
+  }
+ ],
+ "cierre": {
+  "titulo": "¿LE PEGASTE?",
+  "sub": "comentá y seguinos",
+  "pastilla": "se viene otro",
+  "dur": 2.0
+ }
+}
