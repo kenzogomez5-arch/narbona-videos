@@ -1,0 +1,16 @@
+{
+ "salida": "videos/tomi-cap1-operacion-verano.mp4",
+ "chip": "PRESENTADO POR NARBONA",
+ "gancho": ["LAS AVENTURAS DE TOMI", "OPERACIÓN VERANO"],
+ "corte": 2.4,
+ "segmentos": [
+  {"texto": "Este es *Tomi*. Se acerca el verano y al chabón se le ocurre que quiere ponerse en forma.", "clips": ["cap1-escena1-sillon.mp4@0"]},
+  {"texto": "Un día se levantó *motivadísimo*. Este verano iba a ser distinto. Se terminó la joda.", "clips": ["cap1-escena2-espejo.mp4@0"]},
+  {"texto": "Se compró la ropa, salió a correr, y el tipo se sentía *Kipchoge*.", "clips": ["cap1-escena3-sale-a-correr.mp4@0"]},
+  {"texto": "Kilómetro *cero coma dos*: el tipo ya estaba viendo a San Pedro. ¡No le daba ni para cruzar la calle!", "clips": ["cap1-escena4-agotado.mp4@0"]},
+  {"texto": "Que hacía mucho *calor*, que la calle estaba *inclinada*, que el aire estaba pesado... ¡Cualquier excusa le venía bien!", "clips": ["cap1-escena5-excusas.mp4@0"]},
+  {"texto": "Pero pará, campeón. Si vas a empezar a correr, por lo menos elegí bien las *zapatillas*. En *Narbona* tenemos Hoka originales para cada tipo de corredor, y te ayudamos a encontrar las tuyas.", "corte": 1.1, "clips": ["speedgoat-azul.mov@1.0", "clifton10.mov@2.0", "bondi9-blancas.mov@1.5", "rincon4.mov@2.0", "challenger8azul.mov@1.5"]},
+  {"texto": "Dejá de poner excusas, Tomi. ¡A correr, la puta madre! *Narbona*. Originales sin pagar de más.", "clips": ["cap1-escena7-a-correr.mp4@0"]}
+ ],
+ "cierre": {"titulo": "NARBONA", "sub": "originales sin pagar de más", "pastilla": "seguinos para el capítulo 2", "dur": 2.5}
+}

@@ -284,7 +284,7 @@ def main():
     for i, seg in enumerate(guion["segmentos"]):
         a = bordes[i][0]
         b = bordes[i + 1][0] if i + 1 < len(bordes) else largo
-        lista += cortes(seg, a, b, clips_dir, guion.get("corte", 1.1))
+        lista += cortes(seg, a, b, clips_dir, seg.get("corte", guion.get("corte", 1.1)))
     archivos = render_cortes(lista, tmp)
     lst = os.path.join(tmp, "lista.txt")
     open(lst, "w").write("".join("file '%s'\n" % a for a in archivos))
