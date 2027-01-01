@@ -1,0 +1,58 @@
+{
+ "salida": "videos/2027-01-03-tiktok-3-errores-elegir-zapatillas.mp4",
+ "chip": "3 ERRORES",
+ "gancho": [
+  "3 ERRORES AL",
+  "ELEGIR ZAPATILLAS"
+ ],
+ "corte": 1.1,
+ "segmentos": [
+  {
+   "texto": "Tres *errores* que todos cometen cuando compran zapatillas para correr. El tercero es el peor.",
+   "clips": [
+    "clifton10.mov@0.5",
+    "rincon4.mov@1.0"
+   ]
+  },
+  {
+   "texto": "Uno: elegirlas por el *color*. Primero fijate dónde vas a correr, después elegí el color.",
+   "grande": "1",
+   "clips": [
+    "bondi9-celeste.mov@1.0",
+    "transport-verdes.mov@2.0",
+    "arahi7-azules.mov@1.5"
+   ]
+  },
+  {
+   "texto": "Dos: pedir tu *talle de siempre*. Cada marca calza distinto. Medí tu pie en centímetros y preguntanos.",
+   "grande": "2",
+   "clips": [
+    "speedgoat-azul.mov@2.0",
+    "clifton10.mov@3.0",
+    "rincon4.mov@3.5"
+   ]
+  },
+  {
+   "texto": "Tres: usar una zapatilla de *asfalto* para el *cerro*. Para tierra y piedra necesitás una suela con buen agarre.",
+   "grande": "3",
+   "clips": [
+    "challenger8azul.mov@2.0",
+    "speedgoat-naranja.mov@3.0",
+    "speedgoat-azul.mov@4.0"
+   ]
+  },
+  {
+   "texto": "En *Narbona* te ayudamos a elegir la tuya. Todas *originales*. Guardalo y seguinos.",
+   "clips": [
+    "bondi9-blancas.mov@2.0",
+    "clifton10.mov@5.0"
+   ]
+  }
+ ],
+ "cierre": {
+  "titulo": "GUARDALO",
+  "sub": "y seguinos",
+  "pastilla": "se viene otro",
+  "dur": 2.0
+ }
+}

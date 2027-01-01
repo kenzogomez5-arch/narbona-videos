@@ -1,0 +1,56 @@
+{
+ "salida": "videos/2027-01-04-tiktok-cual-te-sirve-hoka.mp4",
+ "chip": "CUÁL TE SIRVE",
+ "gancho": [
+  "¿QUÉ HOKA",
+  "TE SIRVE A VOS?"
+ ],
+ "corte": 1.1,
+ "segmentos": [
+  {
+   "texto": "¿No sabés qué *Hoka* comprarte? Te lo hago fácil en diez segundos.",
+   "clips": [
+    "clifton10.mov@0.5",
+    "bondi9-blancas.mov@0.5"
+   ]
+  },
+  {
+   "texto": "Si buscás la más *amortiguada*, para muchas horas de pie o kilómetros largos: la *Bondi 9*.",
+   "chip": "BONDI 9",
+   "clips": [
+    "bondi9-blancas.mov@2.0",
+    "bondi9-celeste.mov@2.0",
+    "bondi9-blancas.mov@4.0"
+   ]
+  },
+  {
+   "texto": "Si querés una para *todo*, liviana y cómoda: la *Clifton 10*.",
+   "chip": "CLIFTON 10",
+   "clips": [
+    "clifton10.mov@2.0",
+    "clifton10.mov@4.0"
+   ]
+  },
+  {
+   "texto": "Y si corrés en el *cerro*, con tierra y piedra: la *Speedgoat 6*.",
+   "chip": "SPEEDGOAT 6",
+   "clips": [
+    "speedgoat-azul.mov@2.0",
+    "speedgoat-azul.mov@4.5"
+   ]
+  },
+  {
+   "texto": "¿Cuál es la tuya? *Comentá* y te decimos qué talle te queda. Todas *originales* en Narbona.",
+   "clips": [
+    "rincon4.mov@2.0",
+    "clifton10.mov@5.5"
+   ]
+  }
+ ],
+ "cierre": {
+  "titulo": "¿CUÁL ELEGÍS?",
+  "sub": "comentá y seguinos",
+  "pastilla": "originales sin pagar de más",
+  "dur": 2.0
+ }
+}
